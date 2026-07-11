@@ -1,0 +1,21 @@
+"Modelo de datos simple"
+
+"Causa"
+
+ id
+ titulo
+ descripcion
+ fecha
+
+Esta entidad guarda la información de cada causa creada por la comunidad. Sirve para identificar la petición, 
+conocer de qué se trata y saber cuándo fue creada.
+
+"Apoyo"
+
+ id
+ causa_id
+ nombre
+ fecha
+
+Esta entidad registra a las personas que apoyan una causa. El campo "causa_id" relaciona cada apoyo con la causa correspondiente y 
+permite llevar el conteo de los apoyos recibidos.

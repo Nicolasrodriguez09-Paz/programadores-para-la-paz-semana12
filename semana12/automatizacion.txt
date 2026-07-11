@@ -1,0 +1,8 @@
+Automatización
+
+Evento: Cuando un ciudadano registra una nueva causa en la plataforma.
+
+Mensaje: "Hay una nueva causa registrada. Entra a la plataforma para conocerla y, si estás de acuerdo, apóyala."
+
+Información que no debe enviarse: No se deben enviar datos personales como la cédula, el número de teléfono, 
+la dirección, el correo electrónico ni otra información privada de los usuarios para proteger su seguridad.

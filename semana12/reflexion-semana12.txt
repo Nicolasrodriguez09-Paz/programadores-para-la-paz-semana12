@@ -1,0 +1,12 @@
+ 
+ Durante este curso aprendí que la tecnología puede ayudar a fortalecer la participación ciudadana y 
+ la organización de las comunidades. Entendí que una plataforma permite compartir ideas, 
+ apoyar causas y organizar mejor la información. También aprendí la importancia de 
+ usar bases de datos para guardar los registros de forma ordenada. Comprendí que es 
+ necesario proteger los datos personales de las personas y no compartir información 
+ sensible. Además, conocí herramientas como Node.js, Git, Telegram y n8n para crear 
+ y mejorar aplicaciones. Aprendí que la automatización facilita algunas tareas y ahorra 
+ tiempo. También entendí que trabajar en equipo y planificar bien un proyecto hace que 
+ los resultados sean mejores. En general, este curso me dejó nuevos conocimientos sobre cómo 
+ la tecnología puede ayudar a resolver problemas y beneficiar a la comunidad.
+
